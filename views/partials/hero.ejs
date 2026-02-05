@@ -1,0 +1,14 @@
+<section class="hero" style="background-image: url('<%= bgImage %>')">
+  <div class="hero-content">
+    <h1 class="hero-title"><%= title %></h1>
+    <p class="hero-subtitle"><%= subtitle %></p>
+
+    <div class="hero-buttons">
+      <% buttons.forEach(btn => { %>
+        <a href="<%= btn.link %>" class="btn <%= btn.variant || '' %>">
+          <%= btn.text %> →
+        </a>
+      <% }) %>
+    </div>
+  </div>
+</section>

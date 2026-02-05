@@ -1,0 +1,27 @@
+<section class="widgets">
+  <div class="section-header">
+    <h2 class="section-title"><%= title %></h2>
+    <% if (seeAllLink) { %>
+      <a href="<%= seeAllLink %>" class="see-all">See all</a>
+    <% } %>
+  </div>
+
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <% products.forEach(product => { %>
+        <div class="product-card">
+            <div class="product-image">
+          <img 
+            src="<%= product.image %>"
+            alt="<%= product.name %>"
+            loading="lazy"
+          >
+          <span class="price-tag">$<%=product.price %></span>
+        </div>
+          <div class="product-name"><%= product.name %></div>
+          <div class="product-category"><%= product.category %></div>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>

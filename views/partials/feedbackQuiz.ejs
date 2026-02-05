@@ -1,0 +1,84 @@
+<section class="feedback-section container">
+  <h2 class="feedback-title">We Value Your Feedback</h2>
+  <p class="feedback-subtitle">
+    Your responses help us improve your experience while keeping our website efficient and sustainable.
+  </p>
+
+  <form class="feedback-form" method="POST" action="/submit-feedback">
+
+    <!-- Q1 -->
+    <div class="form-group">
+      <label for="recommendScore">
+        1. How likely are you to recommend adidas.com.sg to a friend?
+      </label>
+      <div class="rating-scale">
+        <% for(let i = 1; i <= 10; i++) { %>
+          <label>
+            <input type="radio" name="recommendScore" value="<%= i %>" required>
+            <span><%= i %></span>
+          </label>
+        <% } %>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="form-group">
+      <label for="age">2. What is your age?</label>
+      <input 
+        type="number" 
+        id="age" 
+        name="age" 
+        placeholder="Enter your age"
+        min="1"
+        max="120"
+        required
+      >
+    </div>
+
+    <!-- Q3 -->
+    <div class="form-group">
+      <label>3. What is your gender?</label>
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="gender" value="Male" required>
+          Male
+        </label>
+        <label>
+          <input type="radio" name="gender" value="Female">
+          Female
+        </label>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="form-group">
+    <label for="improvements">
+        5. Tell us how adidas.sg can improve (optional)
+    </label>
+    <textarea 
+        id="improvements" 
+        name="improvements" 
+        rows="4"
+        placeholder="Share your suggestions..."
+    ></textarea>
+    </div>
+
+    <!-- Q6 -->
+    <div class="form-group">
+    <label for="liked">
+        6. Tell us what you liked about adidas.sg (optional)
+    </label>
+    <textarea 
+        id="liked" 
+        name="liked" 
+        rows="4"
+        placeholder="What worked well for you?"
+    ></textarea>
+    </div>
+
+
+    <button type="submit" class="btn submit-btn">
+      Submit Feedback →
+    </button>
+  </form>
+</section>

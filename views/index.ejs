@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("partials/head") %>
+  <body>
+
+    <%- include("partials/header") %>
+    <%- include("partials/hero", {
+      bgImage: "/images/longPics/frontPage.webp",
+      title: "Lunar new year",
+      subtitle: "Stride into the spring season in adidas' lunar new year collection 🐴",
+      buttons: [
+        { text: "Shop Now", link: "https://www.adidas.com.sg/lunar_new_year", variant: 'btn-white'},
+      ]
+    }) %>
+
+  <%- include("partials/productSection", {
+    title: "New Arrivals",
+    seeAllLink: "https://www.adidas.com.sg/lunar_new_year",
+    products: [
+      {
+        name: "Predator Elite Firm Ground Boots",
+        price: 130,
+        category: "Running",
+        image: "images/display_models/CNY_3-STRIPES_WOVEN_PANTS_Black_KR3077_000_plp_model.webp"
+      },
+      {
+        name: "F50 LEAGUE Turf Football Shoes",
+        price: 50,
+        category: "Originals",
+        image: "images/display_models/3_STRIPES_SLIM_TEE_Red_KD3676_000_plp_model.webp"
+      },
+      {
+        name: "ADIDAS Z.N.E WOVEN TRACK TOP",
+        price: 179,
+        category: "Sportswear",
+        image: "images/display_models/ADIDAS_Z.N.E._WOVEN_TRACK_TOP_Burgundy_KD8497_000_plp_model.webp"
+      },
+      {
+        name: "ADIDAS Z.N.E WOVEN TRACK PANTS",
+        price: 109,
+        category: "Sportswear",
+        image: "images/display_models/ADIDAS_Z.N.E._WOVEN_PANT_Burgundy_KE6553_000_plp_model.webp"
+      },
+      {
+        name: "ADIDAS Z.N.E WOVEN TANK",
+        price: 65,
+        category: "Sportswear",
+        image: "images/display_models/ADIDAS_Z.N.E._TANK_White_KF0709_000_plp_model.webp"
+      },
+        {
+          name: "Mercedes - AMG Petronas Formula 1 Team DNA Tee",
+          price: 65,
+          category: "Racing",
+          image: "images/display_models/MERCEDES_-_AMG_PETRONAS_FORMULA_1_TEAM_ENGINEERS_POLO_Shirt_Black_KE5523_HM1.webp"
+        }
+    ]
+  }) %>
+
+
+    <%- include("partials/hero", {
+      bgImage: "/images/longPics/adipro5.webp",
+      title: "Adistar control 5",
+      subtitle: "Running tech heritage recut for the modern era of streetwear.",
+      buttons: [
+        { text: "Shop Men", link: "https://www.adidas.com.sg/adistar", variant: "btn-white"},
+        { text: "Shop Women", link: "https://www.adidas.com.sg/adistar", variant: "btn-white" }
+      ]
+    }) %>
+
+    <%- include("partials/productSection", {
+      title: "New Arrivals",
+      seeAllLink: "https://www.adidas.com.sg/motorsport",
+      products: [
+        {
+          name: "Mercedes - AMG Petronas Formula One Team Las Vegas Track Top Men",
+          price: 119,
+          category: "Performance",
+          image: "images/display_models/Mercedes_-_AMG_Petronas_Formula_One_Team_Las_Vegas_Track_Top_Men_Black_KG4745_HM1.webp"
+        },
+        {
+          name: "Mercedes - AMG Petronas Formula 1 Team DNA Polo Shirt",
+          price: 69,
+          category: "Performance",
+          image: "images/display_models/MERCEDES_-_AMG_PETRONAS_FORMULA_1_TEAM_DNA_POLO_Shirt_Black_KE8165_000_plp_model.webp"
+        },
+        {
+          name: "Mercedes - AMG Petronas Formula 1 Team DNA Graphic Tee",
+          price: 59,
+          category: "Sportswear",
+          image: "images/display_models/MERCEDES_AMG_PETRONAS_FORMULA_1_TEAM_DNA_TEE_Black_KE8161_000_plp_model.webp"
+        },
+        {
+          name: "Mercedes - AMG Petronas Formula 1 Team DNA Tee",
+          price: 65,
+          category: "Racing",
+          image: "images/display_models/MERCEDES_-_AMG_PETRONAS_FORMULA_1_TEAM_ENGINEERS_POLO_Shirt_Black_KE5523_HM1.webp"
+        },
+        {
+          name: "Mercedes - AMG Petronas Formula 1 Team Engineers Polo Shirt",
+          price: 129,
+          category: "Performance",
+          image: "images/display_models/MERCEDES_-_AMG_PETRONAS_FORMULA_1_TEAM_DNA_GRAPHIC_TEE_Black_KE8163_000_plp_model.webp"
+        }
+      ]
+    }) %>
+
+
+    <%- include("partials/seoText") %>
+    <%- include("partials/signUp") %>
+    <%- include("partials/footer") %>
+
+    <script src="/js/carousel.js"></script>
+    <script src="/js/theme.js" defer></script>
+  </body>
+</html>
